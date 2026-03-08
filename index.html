@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HR Input Validation Test</title>
+    <style>
+        body { font-family: Arial; margin: 50px; }
+        .container { max-width: 400px; padding: 20px; border: 1px solid #ddd; }
+        input { width: 100%; padding: 10px; margin: 10px 0; }
+        button { background: green; color: white; padding: 10px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>Employee Name Entry</h3>
+        <p>(Only English letters and numbers allowed)</p>
+        <form>
+            <input type="text" 
+                   pattern="[A-Za-z0-9 ]+" 
+                   title="Please enter in English only. Bangla is not allowed." 
+                   placeholder="Type Name Here..." required>
+            <button type="submit">Save Data</button>
+        </form>
+    </div>
+</body>
+</html>
